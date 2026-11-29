@@ -5,10 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="analise-aprendizagem.css">
+    <link rel="stylesheet" href="../css/configuracoes.css">
 
-    <title>Análise de aprendizagem | Educa+BR</title>
+    <title>Configurações | Educa+BR</title>
 </head>
+
 <body>
 
     <!-- Menu lateral -->
@@ -22,22 +23,18 @@
                 <i class='bx bx-home-alt'></i>
                 <span>Início</span>
             </a>
-
             <a href="registrar-aula.html" class="menu-item">
                 <i class='bx bx-book-add'></i>
                 <span>Registrar aula</span>
             </a>
-
             <a href="historico.html" class="menu-item">
                 <i class='bx bx-history'></i>
                 <span>Histórico de aulas</span>
             </a>
-
-            <a href="analise-aprendizagem.html" class="menu-item active">
+            <a href="analise-aprendizagem.html" class="menu-item">
                 <i class='bx bx-line-chart'></i>
                 <span>Análise de aprendizagem</span>
             </a>
-
             <a href="recomendacoes.html" class="menu-item">
                 <i class='bx bx-bulb'></i>
                 <span>Recomendações</span>
@@ -49,8 +46,7 @@
                 <i class='bx bx-user'></i>
                 <span>Meu perfil</span>
             </a>
-
-            <a href="configuracoes.html" class="menu-item">
+            <a href="configuracoes.html" class="menu-item active">
                 <i class='bx bx-cog'></i>
                 <span>Configurações</span>
             </a>
@@ -61,81 +57,126 @@
     <main class="main-content">
         <header class="topbar">
             <div>
-                <h1>Análise de aprendizagem</h1>
-                <p>Acompanhe os registros das suas aulas e turmas.</p>
+                <h1>Configurações</h1>
+                <p>Gerencie suas preferências e configurações da conta.</p>
             </div>
-
             <div class="profile">
                 <i class='bx bx-user-circle'></i>
                 <span>Professor</span>
             </div>
         </header>
 
-        <!-- Indicadores calculados com base nas aulas registradas -->
-        <section class="analysis-cards">
-            <div class="card">
-                <i class='bx bx-book-open'></i>
-                <h3>Aulas registradas</h3>
-                <p id="total-aulas">0</p>
-            </div>
-
-            <div class="card">
-                <i class='bx bx-book-content'></i>
-                <h3>Disciplinas trabalhadas</h3>
-                <p id="total-disciplinas">0</p>
-            </div>
-
-            <div class="card">
-                <i class='bx bx-group'></i>
-                <h3>Turmas atendidas</h3>
-                <p id="total-turmas">0</p>
-            </div>
-        </section>
-
-        <!-- Quantidade de aulas por disciplina -->
-        <section class="analysis-section">
+        <!-- Configurações da conta -->
+        <section class="settings-section">
             <div class="section-header">
-                <h2>Aulas por disciplina</h2>
+                <div class="section-title">
+                    <i class='bx bx-user'></i>
+                    <h2>Conta</h2>
+                </div>
             </div>
-            <div id="disciplinas-lista" class="data-list"></div>
-            <div id="disciplinas-vazio" class="empty-state">
-                <i class='bx bx-bar-chart-alt-2'></i>
-                <h3>Nenhum registro disponível</h3>
-                <p>Quando você registrar aulas, a quantidade por disciplina aparecerá aqui.</p>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Informações pessoais</h3>
+                    <p>Gerencie seus dados pessoais e informações do perfil.</p>
+                </div>
+                <a href="meu-perfil.html" class="setting-link">
+                    Acessar perfil
+                    <i class='bx bx-chevron-right'></i>
+                </a>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Segurança da conta</h3>
+                    <p>Gerencie sua senha e proteja seu acesso.</p>
+                </div>
+                <span class="setting-status">Em breve</span>
             </div>
         </section>
 
-        <!-- Turmas registradas -->
-        <section class="analysis-section">
+        <!-- Preferências -->
+        <section class="settings-section">
             <div class="section-header">
-                <h2>Turmas atendidas</h2>
+                <div class="section-title">
+                    <i class='bx bx-palette'></i>
+                    <h2>Preferências</h2>
+                </div>
             </div>
-            <div id="turmas-lista" class="tag-list"></div>
-            <div id="turmas-vazio" class="empty-state">
-                <i class='bx bx-group'></i>
-                <h3>Nenhuma turma registrada</h3>
-                <p>As turmas informadas nos registros das aulas aparecerão aqui.</p>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Aparência</h3>
+                    <p>Escolha como deseja visualizar a plataforma.</p>
+                </div>
+                <select class="setting-select" id="aparencia">
+                    <option value="claro">Modo claro</option>
+                    <option value="escuro">Modo escuro</option>
+                </select>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Idioma</h3>
+                    <p>Defina o idioma utilizado na plataforma.</p>
+                </div>
+                <select class="setting-select" id="idioma">
+                    <option value="pt-br">Português (Brasil)</option>
+                </select>
             </div>
         </section>
 
-        <!-- Conteúdos trabalhados -->
-        <section class="analysis-section">
+        <!-- Notificações -->
+        <section class="settings-section">
             <div class="section-header">
-                <h2>Conteúdos trabalhados recentemente</h2>
+                <div class="section-title">
+                    <i class='bx bx-bell'></i>
+                    <h2>Notificações</h2>
+                </div>
             </div>
-            <div id="conteudos-lista" class="content-list"></div>
-            <div id="conteudos-vazio" class="empty-state">
-                <i class='bx bx-notepad'></i>
-                <h3>Nenhum conteúdo registrado</h3>
-                <p>Os conteúdos informados ao registrar as aulas aparecerão nesta área.</p>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Notificações da plataforma</h3>
+                    <p>Receber avisos e atualizações do Educa+BR.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="notificacoes-plataforma" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Lembretes de atividades</h3>
+                    <p>Receber lembretes sobre atividades e registros.</p>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="lembretes-atividades" checked>
+                    <span class="slider"></span>
+                </label>
             </div>
         </section>
-        <p class="analysis-note">
-            Esta análise utiliza somente as informações cadastradas nas aulas.
-            Ela não representa notas ou desempenho dos alunos.
-        </p>
+
+        <!-- Sobre a plataforma -->
+        <section class="settings-section">
+            <div class="section-header">
+                <div class="section-title">
+                    <i class='bx bx-info-circle'></i>
+                    <h2>Sobre a plataforma</h2>
+                </div>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <h3>Educa+BR</h3>
+                    <p>Plataforma de acompanhamento pedagógico.</p>
+                </div>
+                <span class="setting-status">Versão 1.0</span>
+            </div>
+        </section>
     </main>
 
-    <script src="analise-aprendizagem.js"></script>
+    <script src="../pages2/configuracoes.js"></script>
 </body>
 </html>
