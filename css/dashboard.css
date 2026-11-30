@@ -20,24 +20,53 @@ body {
    2. MENU LATERAL        
 ==================================== */  
 
+
 .sidebar {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 250px;
     height: 100vh;
-
-    background-color:  #FFFFFF;
-
+    background-color: #FFFFFF;
     border-right: 1px solid #E2E8F0;
-
     padding: 30px 20px;
-
     display: flex;
     flex-direction: column;
-
 }
+
+/* Área inferior da sidebar */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 15px;
+}
+
+/* Botão de sair */
+
+.logout-button {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 15px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    color: #64748B;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout-button i {
+    font-size: 20px;
+}
+
+.logout-button:hover {
+    background-color: #FEE2E2;
+    color: #DC2626;
+}
+
 
 /* Logo  */
 

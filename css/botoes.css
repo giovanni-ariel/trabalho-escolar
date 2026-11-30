@@ -1,0 +1,100 @@
+
+/* =================================
+   PADRÃO GLOBAL DOS BOTÕES EDUCA+BR
+================================= */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+
+    cursor: pointer;
+    text-decoration: none;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.2s ease,
+        box-shadow 0.25s ease;
+}
+
+/* BOTÃO PRINCIPAL: LOGIN E CADASTRO */
+
+.btn-primary {
+    background-color: #2563EB;
+    color: #FFFFFF;
+
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.18);
+}
+
+.btn-primary:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* BOTÃO DE EXCLUSÃO */
+
+.btn-danger {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+
+    border: 1px solid #FECACA;
+}
+
+.btn-danger:hover {
+    background-color: #DC2626;
+    color: #FFFFFF;
+
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.2);
+}
+
+.btn-danger:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* ACESSIBILIDADE: FOCO PELO TECLADO */
+
+.btn:focus-visible {
+    outline: 3px solid #93C5FD;
+    outline-offset: 3px;
+}
+
+/* BOTÕES DESABILITADOS */
+
+.btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* RESPEITA PREFERÊNCIA POR MENOS ANIMAÇÕES */
+
+@media (prefers-reduced-motion: reduce) {
+    .btn {
+        transition: none;
+    }
+
+    .btn:hover,
+    .btn:active {
+        transform: none;
+    }
+}

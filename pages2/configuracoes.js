@@ -1,33 +1,43 @@
+
 // CONFIGURAÇÕES DE APARÊNCIA E NOTIFICAÇÕES
 
 const aparencia = document.getElementById("aparencia");
 const notificacoesPlataforma = document.getElementById("notificacoes-plataforma");
 const lembretesAtividades = document.getElementById("lembretes-atividades");
 
-// Aplica o tema escolhido
-function aplicarAparencia(modo) {
-    if (modo === "escuro") {
-        document.body.classList.add("modo-escuro");
-    } else {
-        document.body.classList.remove("modo-escuro");
-    }
-}
+/* =================================
+   CONFIGURAÇÃO DE APARÊNCIA
+================================= */
 
-// Carrega as configurações salvas quando a página abre
+// Recupera o tema salvo no navegador
 const aparenciaSalva = localStorage.getItem("aparencia") || "claro";
-aparencia.value = aparenciaSalva;
-aplicarAparencia(aparenciaSalva);
 
-// Salva e aplica a aparência quando o usuário muda a opção
+// Exibe o tema atualmente selecionado
+aparencia.value = aparenciaSalva;
+
+// Aplica o tema ao abrir a página
+window.EducaBR.aplicarTema(aparenciaSalva);
+
+// Detecta quando o professor altera o tema
 aparencia.addEventListener("change", function () {
-    localStorage.setItem("aparencia", aparencia.value);
-    aplicarAparencia(aparencia.value);
+    const novoTema = aparencia.value;
+
+    // Salva a preferência
+    localStorage.setItem("aparencia", novoTema);
+
+    // Aplica o novo tema
+    window.EducaBR.aplicarTema(novoTema);
 });
 
-// Recupera as preferências de notificações
+/* =================================
+   CONFIGURAÇÃO DE NOTIFICAÇÕES
+================================= */
+
+// Recupera as preferências salvas
 const notificacoesSalvas = localStorage.getItem("notificacoesPlataforma");
 const lembretesSalvos = localStorage.getItem("lembretesAtividades");
 
+// Exibe as preferências atuais
 notificacoesPlataforma.checked = notificacoesSalvas === null
     ? true
     : notificacoesSalvas === "true";

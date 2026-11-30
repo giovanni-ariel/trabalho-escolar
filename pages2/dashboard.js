@@ -40,7 +40,6 @@ if (sessao) {
         : sessao.usuario;
 
     document.getElementById("saudacao-professor").textContent = "Olá, " + nome + "!";
-    document.querySelector(".profile span").textContent = nome;
 }
 
 // Leva o professor para a página de registro de aula.
@@ -85,5 +84,24 @@ if (aulasRecentes.length > 0) {
         card.appendChild(titulo);
         card.appendChild(detalhes);
         atividadesLista.appendChild(card);
+    });
+}
+
+
+/* =================================
+   ENCERRAR SESSÃO DO PROFESSOR
+================================= */
+
+const botaoSair = document.getElementById("sair");
+
+if (botaoSair) {
+    botaoSair.addEventListener("click", function() {
+
+        // Encerra a sessão atual
+        sessionStorage.removeItem("usuarioLogado");
+
+        // Retorna à tela de login
+        window.location.href = "login.html";
+
     });
 }

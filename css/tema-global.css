@@ -1,0 +1,330 @@
+
+/* =========================================
+   TEMA ESCURO GLOBAL - EDUCA+BR
+========================================= */
+
+/* ESTRUTURA GLOBAL */
+
+body.modo-escuro {
+    background-color: #0F172A;
+    color: #E2E8F0;
+}
+
+/* Transição do tema */
+body {
+    transition: background-color 0.2s, color 0.2s;
+}
+
+
+/* =========================================
+   MENU LATERAL
+========================================= */
+
+body.modo-escuro .sidebar {
+    background-color: #1E293B;
+    border-color: #334155;
+    border-right-color: #334155;
+}
+
+body.modo-escuro .logo h2 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .menu-item {
+    color: #CBD5E1;
+}
+
+body.modo-escuro .menu-item:hover,
+body.modo-escuro .menu-item.active {
+    background-color: #334155;
+    color: #60A5FA;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+body.modo-escuro .topbar h1 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .topbar p {
+    color: #94A3B8;
+}
+
+body.modo-escuro .profile {
+    color: #E2E8F0;
+}
+
+
+/* =========================================
+   CARTÕES E SEÇÕES GERAIS
+========================================= */
+
+body.modo-escuro .card,
+body.modo-escuro .analysis-section,
+body.modo-escuro .recent-activities,
+body.modo-escuro .settings-section,
+body.modo-escuro .recommendation-card,
+body.modo-escuro .teacher-tip {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .card h3,
+body.modo-escuro .section-header h2 {
+    color: #E2E8F0;
+}
+
+body.modo-escuro .card p {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   CAMPOS DE FORMULÁRIO GERAIS
+========================================= */
+
+body.modo-escuro input,
+body.modo-escuro select,
+body.modo-escuro textarea {
+    background-color: #334155;
+    color: #E2E8F0;
+    border-color: #475569;
+}
+
+body.modo-escuro input::placeholder,
+body.modo-escuro textarea::placeholder {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   TEXTOS SECUNDÁRIOS
+========================================= */
+
+body.modo-escuro p,
+body.modo-escuro .empty-state p {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   DASHBOARD
+========================================= */
+
+body.modo-escuro .welcome,
+body.modo-escuro .recent-card {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .welcome h2,
+body.modo-escuro .recent-card h3,
+body.modo-escuro .empty-state h3 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .welcome p,
+body.modo-escuro .recent-card p,
+body.modo-escuro .empty-state p {
+    color: #94A3B8;
+}
+
+body.modo-escuro .empty-state {
+    color: #CBD5E1;
+}
+
+
+/* =========================================
+   CONFIGURAÇÕES
+========================================= */
+
+body.modo-escuro .section-title h2 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .setting-link {
+    color: #60A5FA;
+}
+
+body.modo-escuro .setting-link:hover {
+    color: #93C5FD;
+}
+
+
+/* =========================================
+   REGISTRAR AULA
+========================================= */
+
+body.modo-escuro .form-container {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .form-header h2 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .form-header p {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   HISTÓRICO DE AULAS
+========================================= */
+
+body.modo-escuro .history-content {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .history-content h2 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .history-content p {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   RECOMENDAÇÕES
+========================================= */
+
+body.modo-escuro .recommendation-section {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .recommendation-section h2,
+body.modo-escuro .recommendation-section h3 {
+    color: #F8FAFC;
+}
+
+body.modo-escuro .recommendation-section p {
+    color: #94A3B8;
+}
+
+
+/* =========================================
+   MEU PERFIL
+========================================= */
+
+/* Cartão do perfil */
+
+body.modo-escuro .profile-card {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .profile-photo {
+    background-color: #334155;
+}
+
+/* Informações */
+
+body.modo-escuro .info-section {
+    background-color: #1E293B;
+    border-color: #334155;
+}
+
+body.modo-escuro .info-item p {
+    color: #F8FAFC;
+}
+
+/* Formulário de edição */
+
+body.modo-escuro .form-perfil {
+    border-top-color: #334155;
+}
+
+body.modo-escuro .campo-formulario input {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    border-color: #475569;
+}
+
+body.modo-escuro .campo-formulario input::placeholder {
+    color: #94A3B8;
+}
+
+/* Botão cancelar */
+
+body.modo-escuro .botao-cancelar {
+    background-color: #334155;
+    color: #F8FAFC;
+}
+
+body.modo-escuro .botao-cancelar:hover {
+    background-color: #475569;
+}
+
+
+/* =========================================
+   LOGIN E CADASTRO
+========================================= */
+
+/* Cartão dos formulários */
+
+body.modo-escuro .container {
+    background-color: #1E293B;
+    border-color: #334155;
+    color: #F8FAFC;
+}
+
+/* Títulos */
+
+body.modo-escuro .container h1 {
+    color: #F8FAFC;
+}
+
+/* Campos */
+
+body.modo-escuro .container .input-box input {
+    background-color: #334155;
+    color: #F8FAFC;
+    border-color: #475569;
+}
+
+body.modo-escuro .container .input-box input::placeholder {
+    color: #94A3B8;
+}
+
+/* Ícones */
+
+body.modo-escuro .container .input-box i {
+    color: #F8FAFC;
+}
+
+/* Lembrar usuário */
+
+body.modo-escuro .remember-forgot label {
+    color: #E2E8F0;
+}
+
+/* Links */
+
+body.modo-escuro .remember-forgot a,
+body.modo-escuro .register-link a {
+    color: #60A5FA;
+}
+
+body.modo-escuro .remember-forgot a:hover,
+body.modo-escuro .register-link a:hover {
+    color: #93C5FD;
+}
+
+/* Texto inferior */
+
+body.modo-escuro .register-link p {
+    color: #CBD5E1;
+}
+
+/* Checkbox */
+
+body.modo-escuro .remember-forgot input[type="checkbox"] {
+    accent-color: #2563EB;
+}

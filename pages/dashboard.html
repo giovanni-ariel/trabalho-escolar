@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/tema-global.css">
     <title>Dashboard | Educa+BR</title>
 </head>
 
@@ -54,6 +55,15 @@
             <span>Configurações</span>  
         </a>
        </div>
+       
+       <div class="sidebar-footer">
+
+    <button id="sair" class="logout-button">
+        <i class="bx bx-log-out"></i>
+        <span>Sair</span>
+    </button>
+
+</div>
     </aside>
 
     <!-- Conteúdo principal -->
@@ -65,9 +75,10 @@
             <p>Acompanhe suas atividades pedagógicas.</p>
         </div>
 
-        <div class="profile">
-            <i class='bx bx-user-circle'></i>
-            <span>Professor</span>
+       <div class="profile">
+    <i class='bx bx-user-circle'></i>
+    <span class="js-nome-professor">Professor</span>
+</div>
         </div>
     </header> 
 
@@ -125,7 +136,7 @@
         <div id="atividades-recentes" class="recent-list"></div>
      </section> 
 </main>
-
+<script src="../js/global.js"></script>
 <script src="../pages2/dashboard.js"></script>
 </body>
 </html>

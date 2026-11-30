@@ -1,43 +1,45 @@
-const formulario = document.getElementById("formcadastro");
+
+// LOGIN DE PROFESSORES - EDUCA+BR
+
+const formulario = document.getElementById("formLogin");
 
 formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const usuario = document.getElementById("usuario").value.trim();
+    // Captura os dados
+    const identificacao = document.getElementById("usuario").value.trim();
     const senha = document.getElementById("senha").value;
-    const email = document.getElementById("email").value.trim().toLowerCase();
 
-    if (usuario === "" || senha === "" || email === "") {
-        alert("Preencha todos os campos!");
+    if (!identificacao || !senha) {
+        alert("Preencha o usuário e a senha!");
         return;
     }
 
-    // Recupera os usuários que já foram cadastrados
-    let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+    // Recupera os usuários cadastrados
+    const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
 
-    // Verifica se o email já está sendo utilizado
-    const emailExiste = usuarios.some(function(conta) {
-        return conta.email === email;
+    // Procura pelo usuário ou e-mail
+    const conta = usuarios.find(function(usuario) {
+        return (
+            usuario.usuario.toLowerCase() === identificacao.toLowerCase() ||
+            usuario.email === identificacao.toLowerCase()
+        ) && usuario.senha === senha;
     });
 
-    if (emailExiste) {
-        alert("Este email já está cadastrado!");
+    // Verifica as credenciais
+    if (!conta) {
+        alert("Usuário ou senha incorretos!");
         return;
     }
 
-    // Cria o novo usuário
-    const novoUsuario = {
-        usuario: usuario,
-        senha: senha,
-        email: email
-    };
+    // Cria a sessão do professor
+    sessionStorage.setItem("usuarioLogado", JSON.stringify({
+        usuario: conta.usuario,
+        email: conta.email
+    }));
 
-    // Adiciona o usuário à lista e salva no navegador
-    usuarios.push(novoUsuario);
-    localStorage.setItem("usuarios", JSON.stringify(usuarios));
+    alert("Login realizado com sucesso!");
 
-    alert("Cadastro realizado com sucesso!");
-
-    // Leva o usuário para a página de login
-    window.location.href = "login.html";
+    // Redireciona para o dashboard
+    window.location.href = "dashboard.html";
 });

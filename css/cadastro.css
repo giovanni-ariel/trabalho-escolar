@@ -13,7 +13,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-image: ;
+    background-image: none;
     background-position: center;
     background-size: cover;
 }

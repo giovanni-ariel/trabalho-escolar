@@ -96,6 +96,8 @@ formulario.addEventListener("submit", function(event) {
         email: usuarioAtual.email
     }));
 
+    window.EducaBR.atualizarNomeProfessor();
+
     mostrarInformacoes();
     formulario.hidden = true;
     botaoEditar.hidden = false;
